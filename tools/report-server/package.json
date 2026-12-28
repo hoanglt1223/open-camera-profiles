@@ -1,0 +1,14 @@
+{
+  "name": "open-camera-reports",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "import": "node import-reports.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.1"
+  }
+}
